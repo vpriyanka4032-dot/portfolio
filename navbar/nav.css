@@ -1,0 +1,37 @@
+ .hero{
+    color:rgb(223, 23, 23);
+    text-align:center;
+    padding:10px;
+    height:900px;
+    /* background-color:teal; */
+    background-image:url("photo.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+} 
+
+
+
+
+/* body{
+    background-color:rgb(107, 105, 194);
+    color:white
+}  */
+a{
+    color:chartreuse;
+    text-decoration: none;
+    margin:0 30px;
+    font-size:25px;
+    font-family:monospace;
+}
+nav{
+    background-color:whitesmoke;
+    text-align: center;
+    padding:20px;
+    border-radius:6px;
+    width:1000px
+}
+a:hover{
+    color:rgb(218, 14, 150);
+    transition:all 1s;
+}

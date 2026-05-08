@@ -1,0 +1,118 @@
+/* simple selectors */
+/* element name selector */
+  body{
+    background-color:blueviolet
+}
+h1{
+    text-align:center;
+    font-size:100px;
+    color:cornflowerblue
+}
+/* id selector */
+* #heading2{
+    font-size:50px;
+    font-family:monospace;
+    color:rgb(0,89,89);
+    text-decoration:underline;
+}
+/* class selectors*/ 
+.allheading{
+    background-color:red;
+    padding:10px;
+    color:white;
+    font-size:25px
+}
+.textblock{
+    color:crimson
+}
+/* universal selector*/ 
+*{
+    font-family: sans-serif;
+    color:white
+}
+/* Group selector*/ 
+p,span,h4{
+    color:blue;
+}  
+<----------------------------------------------------------------------------------------------------------------------->
+/* combinator selector */
+/* space */
+
+ div p{
+    color:red;
+}
+div ul li{
+    background-color:aqua;
+    color:fuchsia
+} 
+/* > symbol*/ 
+div > p{
+    background-color:blue;
+    color:white;
+    padding:10px
+}
+div > ul > p{
+    color:rgb(30, 210, 60);
+    list-style-type:lower-greek;
+} 
+
+
+div + p{
+    background-color:red;
+    color:whitesmoke;
+} 
+
+<-------------------------------------------------------------------------------------------------------------------------------------->
+
+/*Css pesudo clases*/
+div > a:link{
+color:orange;
+text-decoration:none;
+}
+
+div > a:active{
+    color:blue;
+}
+
+div > a:visited{
+    color:black;
+}
+
+div > a: hover{
+    color:pink;
+    text-decoration:underline;
+    font-size:22px;
+}
+
+<-------------------------------------------------------------------------------------------------------->
+/* pseudo element selector */
+div >p::before{
+    content:"start";
+    color:blue;
+}
+
+div >p::after{
+    content:"end";
+    color:red
+}
+
+div>p::first-letter{
+    font-size:48px
+}
+div > p::first-line{
+    color:green
+}
+input::placeholder{
+    color:blue;
+    font-size:12px
+}
+
+<---------------------------------------------------------------------------------------------------------->
+input[type="text"]{
+    width:300px;
+    border:2px solid red;
+}
+
+
+
+

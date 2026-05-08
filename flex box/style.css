@@ -1,0 +1,48 @@
+.flexcontainer{
+    background-color: blueviolet;
+    height: 60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap;
+}
+.flexitems{
+    background-color: darkblue;
+    color: white;
+    padding: 25px;
+    font-size: 48px;
+    margin: 1px;
+    width: 200px;
+    height: 100px;
+}
+.item-1{
+    order:3;
+}
+.item-2{
+    order:4;
+}
+.item-2{
+    order:1;
+}
+.item-2{
+    order:2;
+}
+
+nav{
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu{
+    list-style:none;
+    display:flex;
+}
+.menu >li>a{
+    text-decoration: none;
+    color: white;
+    margin:0 20px
+}

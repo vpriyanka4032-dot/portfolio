@@ -1,0 +1,18 @@
+#box{
+    background-color:aqua;
+    padding:100px 150px 25px;
+    padding:100px 200px;
+    
+    
+    border-width: 5px;
+    border-color: aqua;
+    border-style:double;
+    border:10px solid orange;
+  
+
+
+    outline:10px  solid red;
+    margin:150px  100px 150px 100px;
+}
+
+

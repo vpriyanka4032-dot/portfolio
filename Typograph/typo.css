@@ -1,0 +1,22 @@
+div>p:nth-child(1){
+    font-size:32px;
+    font-family:cursive;
+    font-family:"lobster two",sans-serif;
+}
+div>p:nth-child(2){
+    color:darkblue;
+    font-size:26;
+    text-align:center;
+    text-decoration-color:black;
+    text-decoration-style:wavy;
+    text-decoration-line:underline;
+}
+div>p:nth-child(3){
+    color:darkgreen;
+    font-size:28;
+    text-transform:capitalize;
+    text-shadow:10px 10px 3px grey
+}
+div>p:nth-child(4){
+    text-indent:100px;
+}

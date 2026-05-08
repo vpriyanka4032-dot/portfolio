@@ -1,0 +1,15 @@
+div{
+    color:white;
+    text-align:center;
+    padding:10px;
+    height:500px;
+    background-color:teal;
+    background-image:
+    background-size:300px 300px;
+    background-position:left bottom;
+    background:teal url;
+    background-image:linear-gradient;
+    background-image:radial-gradient;
+    background-image:conic-gradient;
+
+}

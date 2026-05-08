@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* logo */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo{
+    height:35px;   /* small size */
+    width: 35px;
+    object-fit:contain;
+    margin-right: 10px;
+}
+
+*{
+    font-family: "poppins",sans-serfi;
+    font-weight: 400px;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --primarycolor:#B33791;
+    --secondarycolor:#C562AF;
+    --litecolor:#FEC5F6;
+    --white:#fff;
+    --lightgray:#161616;
+}
+body{
+    background-color: var(--primarycolor);
+}
+
+nav{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav >h2{
+    color: var(--litecolor);
+    font-weight: 600;
+    padding-left: 50px;
+}
+#menu >a{
+    text-decoration: none;
+    color: var(--litecolor);
+    font-size: 12px;
+    margin: 0 15px;
+}
+#menu >a:hover{
+    color: var(--white);
+}
+
+#btn1{
+    border:1px solid var(--litecolor);
+    background-color: transparent;
+    color: var(--litecolor);
+    padding: 6px 25px;
+    border-radius: 20px;
+    font-weight: 600px;
+}
+
+#btn2{
+    background-color:var(--litecolor);
+    border:1px solid var(--litecolor); 
+    background-color: transparent;
+    color: var(--white);
+    padding: 6px 25px;
+    border-radius: 20px;
+    font-weight: 600px;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+article > h1{
+      color:var(--white);
+      font-size: 4rem;
+      font-weight: 600;
+}
+article > h1{
+      color:var(--white);
+}
+
+article > p{
+    color:var(--lightgray);
+    font-size: 14px;
+    width: 500px;
+    margin-bottom: 40px;
+}
+section{
+    padding: 40px;
+}
+
+/* RESPONSIVENESS */
+@media screen and(width<425px){
+    nav{
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    main{
+        flex-direction: column;
+        padding:10px;
+    }
+    article >h1{
+        font-size: 2rem;
+    }
+
+    article >p{
+        width:auto;
+        margin-bottom: 25px;
+    }
+    section > img{
+        width:350px;
+        margin-top:10px;
+    }
+}
+
+
+
+
+
+
+

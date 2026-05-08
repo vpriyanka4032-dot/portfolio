@@ -1,0 +1,178 @@
+body{
+   background-image: url(back1.png);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+    /* background-color: #bd0aa5; */
+}
+
+/*  NAVBAR  */
+
+header {
+    /* background: #f81fc9; */
+    color: rgb(224, 12, 12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: rgb(245, 12, 12);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color:orange;
+}
+
+/*  HERO  */
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(to right, #d440c1, #e445c9); */
+    color: rgb(240, 8, 8);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    /* background: rgb(149, 175, 245); */
+    border: none;
+    color: rgb(218, 70, 70);
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: rgb(235, 9, 9);
+}
+
+/*  SECTIONS  */
+
+section {
+    padding: 80px 50px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #e60b0b;
+}
+
+/*  PROJECT CARDS */
+
+.project-box {
+    background: #549ef3;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(245, 5, 5, 0.952);
+}
+
+/* CONTACT  */
+
+#contact {
+    /* background: #be37a1; */
+}
+
+
+
+.btn {
+    /* background: rgb(142, 166, 235); */
+    border: 2px solid rgb(202, 49, 49);
+    padding: 10px 20px;
+    color: rgb(231, 5, 5);
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.btn-outline {
+    border: 2px solid rgb(243, 11, 11);
+    padding: 8px 18px;
+    color: rgb(243, 10, 10);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #5c03d1;
+}
+
+.btn-outline:hover {
+    background: rgb(76, 1, 250);
+    color: #f30c0c;
+}
+
+/*  FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    /* background: #df58cd; */
+    color: #f80404;
+}
+
+/*  RESPONSIVE  */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+}

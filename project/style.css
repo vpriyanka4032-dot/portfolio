@@ -1,0 +1,42 @@
+h1{
+    color:black;
+    /* background-color:blueviolet; */
+    font-size:20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-color:  lightcyan;
+    background-size:cover;
+}
+#head{
+    color:rgb(8, 19, 2);
+    font-size:30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.head2{
+    color:rgb(2, 3, 19);
+    font-size:25px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+a{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.right-img{
+  float: right;
+  width: 600px;
+  height: 500px;
+  padding:50px;
+}
+
+
+button{
+    background-color:lightcoral;
+    color:blue;
+}
+
